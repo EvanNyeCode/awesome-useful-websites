@@ -750,6 +750,7 @@ Each website is included only once. Some websites can fall into multiple categor
 
 ### Freelancing
 
+- [QuoteBoundary](https://quoteboundary.evanguy.chatgpt.site/?utm_source=github&utm_medium=readme&utm_campaign=awesome_useful_websites&utm_content=freelancing) - Browser-first toolkit for freelancers to plan rates, prepare quotes, and document scope changes; free core, no account or uploads required.
 - [Remote Starter Kit](https://www.remotestarterkit.com/) - The ultimate list of tools and processes for remote teams.
 - [Fiverr](https://www.fiverr.com/) - Find the perfect freelance services for your business.
 - [Upwork](https://www.upwork.com/) - Hire freelancers and get freelancers jobs online.
